@@ -1,0 +1,653 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "417ab38c-e7ab-4198-95c5-7732eab1ec37")
+	(paper "A4")
+	(title_block
+		(title "Ender-3v1, Parts, BigTreeTech")
+		(date "2026-12-09")
+		(rev "0")
+		(company "Josh 'Jekotia' Ameli")
+	)
+	(lib_symbols
+		(symbol "Printer Parts:BTT_SFS_V2"
+			(pin_names
+				(offset 0.002)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SEN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BTT SFS V2.0 Smart"
+				(at 0 4.064 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Printer Parts:BTT_SFS_V2"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value Cont." "Filament Sensor"
+				(at 0 2.286 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BTT_SFS_V2_0_1"
+				(rectangle
+					(start -10.16 12.7)
+					(end 10.16 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BTT_SFS_V2_1_1"
+				(pin power_in line
+					(at -7.62 15.24 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 15.24 270)
+					(length 2.54)
+					(name "SWITCH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 15.24 270)
+					(length 2.54)
+					(name "MOTION"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 15.24 270)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 200.025 13.335)
+		(end 283.845 115.57)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0a0c89f2-9978-4c43-a7e8-88732fd2e242")
+	)
+	(rectangle
+		(start 13.335 13.335)
+		(end 106.68 115.57)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "428c3d09-3c66-4fba-b643-a8341c58faa2")
+	)
+	(rectangle
+		(start 13.335 115.57)
+		(end 106.68 196.85)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b0367289-f38b-424a-8e49-b70b2429113e")
+	)
+	(rectangle
+		(start 106.68 13.335)
+		(end 200.025 115.57)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c9342c2f-b232-47ce-99ac-5d230b667dea")
+	)
+	(rectangle
+		(start 106.68 115.57)
+		(end 175.26 196.85)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cfcb9504-992a-44bb-8dab-ca3a4b43fd22")
+	)
+	(rectangle
+		(start 175.26 115.57)
+		(end 283.845 164.465)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d7d67988-f179-4059-81b4-e0d7e543fc80")
+	)
+	(text "Y-Axis"
+		(exclude_from_sim no)
+		(at 153.035 21.59 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "1b73654f-a674-42dc-8a89-4c738b928770")
+	)
+	(text "Tool Head"
+		(exclude_from_sim no)
+		(at 60.96 20.955 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "56025c52-d5ae-437e-b7f3-a6cb88a4876c")
+	)
+	(text "Extruder"
+		(exclude_from_sim no)
+		(at 140.97 123.825 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "720fddd1-3b2d-4e04-8250-921ed12fd6cb")
+	)
+	(text "X-Axis"
+		(exclude_from_sim no)
+		(at 230.1192 121.92 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "81c4219f-e996-48d0-979a-2a2c36ef760e")
+	)
+	(text "Z-Axis"
+		(exclude_from_sim no)
+		(at 241.3 20.955 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "9ca947e3-c985-459d-b815-f86a5b058248")
+	)
+	(text "Screen"
+		(exclude_from_sim no)
+		(at 55.88 124.46 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "fb2777e9-fcd3-4981-9ee9-d063d848edfc")
+	)
+	(bus_entry
+		(at 135.89 163.195)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "097c872d-49fd-45de-b61c-b585f8fab666")
+	)
+	(bus_entry
+		(at 135.89 154.305)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d366385-3986-48b3-834d-905f7f69a3c0")
+	)
+	(bus_entry
+		(at 135.89 158.115)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d666cd2-5009-4c4d-a3fc-aad406cb8aef")
+	)
+	(bus_entry
+		(at 130.81 150.495)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b86a9fc7-6af8-4614-84a1-1a729526912f")
+	)
+	(wire
+		(pts
+			(xy 135.89 147.955) (xy 135.89 154.305)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3711164b-10e4-44cb-8564-47cdd4e0b849")
+	)
+	(bus
+		(pts
+			(xy 128.905 150.495) (xy 130.81 150.495)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d2248c8-c548-4a42-9af8-58bf06975ef2")
+	)
+	(bus
+		(pts
+			(xy 135.255 168.91) (xy 133.35 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5db428cc-a97c-4e21-b629-18445a143cf0")
+	)
+	(wire
+		(pts
+			(xy 135.89 163.195) (xy 155.575 163.195)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89721673-1baf-46fc-9be6-64750d6af278")
+	)
+	(wire
+		(pts
+			(xy 135.89 158.115) (xy 155.575 158.115)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c6b50fd-c3a3-4ba7-b167-992edd503b04")
+	)
+	(wire
+		(pts
+			(xy 135.89 147.955) (xy 155.575 147.955)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1c7de25-f689-4f6b-a1d6-d10170472c93")
+	)
+	(wire
+		(pts
+			(xy 133.35 153.035) (xy 155.575 153.035)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a93356b0-a9b5-49b1-99d1-074702d432aa")
+	)
+	(bus
+		(pts
+			(xy 133.35 156.845) (xy 133.35 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7d1d31f-0296-4a22-876a-735c5228cf63")
+	)
+	(label "FILAMENT.GND"
+		(at 135.89 147.955 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0aa495f0-dcb6-40ab-94f5-52471cf5f7e5")
+	)
+	(label "FILAMENT.VCC"
+		(at 135.89 163.195 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e470c9d-d341-4e6b-ad57-8c75f6b6d554")
+	)
+	(label "LIMIT_Z.SIG"
+		(at 139.7 153.035 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7e5f173-b70a-4fb7-9dd1-59ecccb6cbad")
+	)
+	(label "FILAMENT.SIG"
+		(at 135.89 158.115 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd045b58-653e-4f75-ac7d-ff64de2d9374")
+	)
+	(global_label "FILAMENT{GND SIG VCC}"
+		(shape input)
+		(at 135.255 168.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3974c3a3-e606-43c2-a7cd-239ad1e9fd29")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.608 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "LIMIT_Z{GND SIG}"
+		(shape input)
+		(at 128.905 150.495 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5025ccca-98c1-45a4-b35e-1bfdeb912cf2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.023 150.495 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Printer Parts:BTT_SFS_V2")
+		(at 170.815 155.575 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "73792bb6-ed89-4ade-baef-051899ad13d4")
+		(property "Reference" "SEN4"
+			(at 170.815 155.575 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BTT SFS V2.0 Smart"
+			(at 166.37 155.575 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Printer Parts:BTT_SFS_V2"
+			(at 170.815 153.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.815 153.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 170.815 153.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Cont." "Filament Sensor"
+			(at 168.529 155.575 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "106bcb6e-334b-4fca-8faf-89518b2537b8")
+		)
+		(pin "1"
+			(uuid "69fee7f9-c156-4171-b809-8325c99f8edc")
+		)
+		(pin "4"
+			(uuid "6c1dbf7e-4eff-4c59-b71d-c1d687f19206")
+		)
+		(pin "3"
+			(uuid "c769500c-7f7f-4f5a-ab59-7b761bb7311c")
+		)
+		(instances
+			(project "ender-3v1-on-creality-4.2.7"
+				(path "/48d60235-a60b-4554-87ca-7ffa9a41ebd2"
+					(reference "SEN4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(group "BTT_SFS_V21"
+		(uuid "2bbb12c5-b9c4-4f56-bc73-c027d653b014")
+		(lib_id "Printer Parts:BTT_SFS_V2")
+		(members "097c872d-49fd-45de-b61c-b585f8fab666" "0aa495f0-dcb6-40ab-94f5-52471cf5f7e5"
+			"2e470c9d-d341-4e6b-ad57-8c75f6b6d554" "3711164b-10e4-44cb-8564-47cdd4e0b849"
+			"3974c3a3-e606-43c2-a7cd-239ad1e9fd29" "3d2248c8-c548-4a42-9af8-58bf06975ef2"
+			"5025ccca-98c1-45a4-b35e-1bfdeb912cf2" "5db428cc-a97c-4e21-b629-18445a143cf0"
+			"73792bb6-ed89-4ade-baef-051899ad13d4" "7d366385-3986-48b3-834d-905f7f69a3c0"
+			"89721673-1baf-46fc-9be6-64750d6af278" "8c6b50fd-c3a3-4ba7-b167-992edd503b04"
+			"9d666cd2-5009-4c4d-a3fc-aad406cb8aef" "a1c7de25-f689-4f6b-a1d6-d10170472c93"
+			"a93356b0-a9b5-49b1-99d1-074702d432aa" "b7e5f173-b70a-4fb7-9dd1-59ecccb6cbad"
+			"b86a9fc7-6af8-4614-84a1-1a729526912f" "c7d1d31f-0296-4a22-876a-735c5228cf63"
+			"cd045b58-653e-4f75-ac7d-ff64de2d9374"
+		)
+	)
+	(group "Z-Axis1"
+		(uuid "74f267a2-ba8d-4364-a89f-8128aefbc6f4")
+		(members "9ca947e3-c985-459d-b815-f86a5b058248")
+	)
+	(group "Extruder2"
+		(uuid "a56be86c-91ae-4e21-93b5-b5914bad5508")
+		(members "720fddd1-3b2d-4e04-8250-921ed12fd6cb")
+	)
+	(group "Tool Head1"
+		(uuid "ade01694-1153-4df8-ab4b-f1c36fdb212a")
+		(members "56025c52-d5ae-437e-b7f3-a6cb88a4876c")
+	)
+	(group "Extruder11"
+		(uuid "bac1ed17-b921-471d-a905-10392ca221cb")
+		(members "fb2777e9-fcd3-4981-9ee9-d063d848edfc")
+	)
+	(group "Y-Axis1"
+		(uuid "e02ded72-1bef-4b74-8380-41582cd1f590")
+		(members "1b73654f-a674-42dc-8a89-4c738b928770")
+	)
+	(sheet_instances
+		(path "/"
+			(page "3")
+		)
+	)
+)
