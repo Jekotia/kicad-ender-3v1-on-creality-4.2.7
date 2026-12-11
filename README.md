@@ -19,7 +19,7 @@ This was made using kicad's 10.0 release. I haven't followed its development his
 2. Open `ender-3v1-on-creality-4.2.7.kicad_pro` with kicad.
 3. Open the Schematic and/or PCB Editor(s) from kicad's project window.
 
-   * In the schematic editor, you can basically ignore everything in the UI except for the Schematic Hierarchy on the left side of the window, and ![kicad's Highlight Net button](https://github.com/user-attachments/assets/7459580a-9215-498a-96ff-9cbf21812399). You can also use the backtick (`) key to highlight the connections for the pin or wire **currently under the cursor** in both Schematic & PCB editors. Esc will clear a highlight.
+   * In the schematic editor, you can basically ignore everything in the UI except for the Schematic Hierarchy on the left side of the window, and the Highlight Nets button ![kicad's Highlight Net button](https://github.com/user-attachments/assets/7459580a-9215-498a-96ff-9cbf21812399). You can also use the backtick (`) key to highlight the connections for the pin or wire **currently under the cursor** in both Schematic & PCB editors. Esc will clear a highlight.
    * The PCB editor does not have a Highlight button, however, anything selected in it will be highlighted in the Schematic view and vice-versa. Use this to see what connects where, plan wiring changes, etc.
 
 [![mainboard net highlight](https://github.com/user-attachments/assets/e4ab92cd-fe4c-4620-aa42-cf465caab2af)](https://github.com/user-attachments/assets/f9a920a6-f763-4a9c-bd8c-fbc6b08c5714)
